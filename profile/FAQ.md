@@ -17,18 +17,15 @@ others.
 
 ### What is the current project status?
 
-KeePass Web is in the final stages of reaching a stable, GA 1.0 release. The
-infrastructure — the domain, GitHub Pages, sponsorship tiers, and organization
-documentation — has been in place since June 2026, and pre-1.0 versions with
-full KDBX read and write support and a Google Drive connector are already
-published on the [GitHub releases page][releases] and served identically at
-[keepass-web.app][kpo]. Older KeePass 1.x `.kdb` database support is not part
-of GA scope and may follow in a later release as demand warrants.
+KeePass Web is generally available, starting with version 1.0.0. It reads and
+writes KDBX databases, whether they live on your own disk or in Google Drive.
+Each release is published on the [GitHub releases page][releases] and served
+identically at [keepass-web.app][kpo]. Older KeePass 1.x `.kdb` databases
+aren't supported, and support may follow in a later release as demand warrants.
 
-These are beta releases. We'd welcome beta testers willing to put a real (or
-throwaway test) database through its paces and report what breaks —
-[open an issue][issues] with what you found, or follow and comment on
-[our GA tracking issue][ga-issue] to see what's left. Follow development at
+Generally available doesn't mean finished, and we'd like to hear what breaks.
+Put a real (or throwaway test) database through its paces and
+[open an issue][issues] with what you found. Follow development at
 [github.com/keepass-web][ghorg].
 
 ### What is a KDBX file?
@@ -267,7 +264,6 @@ the published checksum.
 [kpo]:https://keepass-web.app
 [ghs]:https://github.com/sponsors/keepass-web
 [releases]:https://github.com/keepass-web/source-application/releases
-[ga-issue]:https://github.com/keepass-web/source-application/issues/1
 [ghpages]:https://pages.github.com
 [ghrepo]:https://github.com/keepass-web/keepass-web.app
 [ghorg]:https://github.com/keepass-web
